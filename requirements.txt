@@ -1,0 +1,7 @@
+python-telegram-bot==20.8
+SpeechRecognition==3.10.4
+pydub==0.25.1
+torch==2.1.2 --index-url https://download.pytorch.org/whl/cpu
+torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cpu
+torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu
+coqui-tts==0.22.0
